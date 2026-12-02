@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mdtt-training-placement
+    runtime: static
+    buildCommand: "echo 'No build step required for this static website'"
+    staticPublishPath: .

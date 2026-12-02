@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f8ff" />
+    <title>Enquiry received | MDTT Training &amp; IT Solution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      .thank-you-page { min-height: 100vh; display: grid; place-items: center; padding: 32px 0; }
+      .thank-you-card { width: min(100%, 620px); padding: clamp(30px, 7vw, 64px); border: 1px solid #e3eaf5; border-radius: 14px; background: #fff; box-shadow: 0 30px 90px rgba(20, 43, 87, .1); text-align: center; }
+      .thank-you-icon { width: 66px; height: 66px; display: grid; place-items: center; margin: 0 auto 24px; border-radius: 50%; background: #eaf0ff; color: #315fca; font-size: 30px; }
+      .thank-you-card .eyebrow { justify-content: center; }
+      .thank-you-card h1 { margin: 0; font-family: var(--font-display); font-size: clamp(38px, 7vw, 58px); letter-spacing: -.07em; line-height: 1.1; }
+      .thank-you-card h1 span { color: #315fca; }
+      .thank-you-card > p:not(.eyebrow) { max-width: 420px; margin: 18px auto 26px; color: #737f92; font-size: 14px; line-height: 1.8; }
+      .thank-you-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+      .thank-you-brand { display: flex; justify-content: center; margin-bottom: 36px; }
+    </style>
+  </head>
+  <body>
+    <main class="thank-you-page">
+      <section class="thank-you-card" aria-labelledby="thank-you-title">
+        <a class="brand thank-you-brand" href="index.html" aria-label="MDTT Training &amp; IT Solution home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-copy"><strong>MDTT</strong><small>TRAINING &amp; IT SOLUTION</small></span>
+        </a>
+        <span class="thank-you-icon" aria-hidden="true">✓</span>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Enquiry submitted</p>
+        <h1 id="thank-you-title">Thanks for <span>reaching out.</span></h1>
+        <p>Your enquiry has been sent to the MDTT team. We appreciate your interest and will be in touch.</p>
+        <div class="thank-you-actions">
+          <a class="button button-dark" href="index.html">Back to home <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="index.html#courses">Explore courses</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
